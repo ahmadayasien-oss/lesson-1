@@ -1,4 +1,7 @@
 import React from 'react';
+import Header from '../comp/Header';
+
+import Footer from '../comp/Footer'
 
 const Html = () => {
     return (
@@ -135,11 +138,8 @@ const Html = () => {
   <main>
    html page
   </main>
-  <footer>
-    React Course - Level 1 (session 1)
-    <span>🧡</span>
-  </footer>
-
+ <Footer/>
+<Header/>
         </div>
     );
 }
